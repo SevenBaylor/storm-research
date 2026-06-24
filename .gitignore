@@ -1,0 +1,10 @@
+# 研究输出（每次运行时生成，不入库）
+research-output/
+
+# 临时文件
+*.tmp
+/tmp/
+
+# 系统文件
+.DS_Store
+Thumbs.db
